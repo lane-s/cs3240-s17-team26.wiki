@@ -1,1 +1,1 @@
-Vijay Shivakumar 
+[Linking](https://github.com/lane-s/cs3240-s17-team26/wiki/Test-wiki-page)Vijay Shivakumar 
